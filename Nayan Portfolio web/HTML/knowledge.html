@@ -1,0 +1,935 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+    content="Explore Nayan Tadas's IT knowledge base covering Windows, Linux, networking commands, protocols, port numbers and essential IT Support concepts.">
+
+<!-- Author and Search Engine Settings -->
+<meta name="author" content="Nayan Tadas">
+<meta name="robots" content="index, follow">
+
+<!-- Social Media Preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="IT Knowledge Base | Nayan Tadas">
+<meta property="og:description" content="Learn about Windows, Linux, networking commands, protocols, port numbers and IT Support concepts.">
+<meta property="og:url" content="https://nayantadas07.github.io/nayan-portfolio/HTML/knowledge.html">
+<meta property="og:image" content="https://nayantadas07.github.io/nayan-portfolio/assets/images/nayan-profile.jpg">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="IT Knowledge Base | Nayan Tadas">
+<meta name="twitter:description" content="Technical notes and learning resources for IT Support and Networking.">
+<meta name="twitter:image" content="https://nayantadas07.github.io/nayan-portfolio/assets/images/nayan-profile.jpg">
+
+    <title>Knowledge Base | Nayan Tadas</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">N</span>
+            <span>Nayan<span class="blue-text">.IT</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="troubleshooting.html">Troubleshooting</a>
+            <a href="knowledge.html" class="active">Knowledge Base</a>
+            <a href="tools.html">Tools</a>
+            <a href="certifications.html">Certifications</a>
+            <a href="bug-smash.html" class="arcade-icon" title="Play IT Bug Smash" aria-label="Play IT Bug Smash">
+    <i class="fas fa-gamepad"></i>
+</a>
+            <a href="contact.html" class="contact-link">Contact</a>
+            
+        </nav>
+
+    </header>
+
+
+    
+<main class="knowledge-page">
+
+    <!-- PAGE INTRODUCTION -->
+    <section class="knowledge-heading">
+        <p class="section-label">TECHNICAL REFERENCE LIBRARY</p>
+        <h1>IT Knowledge <span class="blue-text">Base</span></h1>
+        <p>
+            A professional technical reference covering computer hardware,
+            operating systems, networking, IT support, system administration,
+            cloud computing, cybersecurity and emerging technologies.
+        </p>
+    </section>
+
+
+    <!-- 01 COMPUTER HARDWARE -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">01</span>
+            <h2>Computer Hardware Fundamentals</h2>
+        </div>
+
+        <p>Computer hardware refers to the physical components of a computer system.</p>
+
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Component</th><th>Function</th></tr></thead>
+                <tbody>
+                    <tr><td>CPU</td><td>Central Processing Unit; executes instructions and performs calculations.</td></tr>
+                    <tr><td>Motherboard</td><td>Main circuit board connecting system components.</td></tr>
+                    <tr><td>RAM</td><td>Volatile memory used to store data temporarily while programs run.</td></tr>
+                    <tr><td>ROM</td><td>Non-volatile memory used to store firmware.</td></tr>
+                    <tr><td>HDD</td><td>Magnetic storage device used for persistent data storage.</td></tr>
+                    <tr><td>SSD</td><td>Flash-based storage device with no moving mechanical parts.</td></tr>
+                    <tr><td>GPU</td><td>Processes graphics and parallel computing workloads.</td></tr>
+                    <tr><td>SMPS / PSU</td><td>Converts electrical power into regulated power for computer components.</td></tr>
+                    <tr><td>NIC</td><td>Network Interface Card connects a device to a network.</td></tr>
+                    <tr><td>BIOS / UEFI</td><td>Firmware that initializes hardware and starts the boot process.</td></tr>
+                    <tr><td>CMOS Battery</td><td>Maintains the real-time clock and certain firmware settings.</td></tr>
+                    <tr><td>Heat Sink</td><td>Transfers heat away from components such as the CPU.</td></tr>
+                    <tr><td>Cooling Fan</td><td>Moves air to help maintain safe operating temperatures.</td></tr>
+                    <tr><td>UPS</td><td>Provides temporary backup power during electrical interruptions.</td></tr>
+                    <tr><td>Expansion Card</td><td>Adds capabilities such as graphics, networking or additional ports.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>Important Hardware Interfaces</h3>
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>SATA</h3><p>Interface commonly used to connect HDDs and SATA SSDs.</p></div>
+            <div class="fundamental-card"><h3>NVMe</h3><p>Storage protocol designed for high-speed access through PCIe.</p></div>
+            <div class="fundamental-card"><h3>PCIe</h3><p>High-speed expansion interface for GPUs, network cards and storage devices.</p></div>
+            <div class="fundamental-card"><h3>USB</h3><p>Standard interface for connecting peripherals and transferring data.</p></div>
+            <div class="fundamental-card"><h3>HDMI</h3><p>Digital interface for transmitting audio and video.</p></div>
+            <div class="fundamental-card"><h3>DisplayPort</h3><p>Digital display interface used by monitors and graphics devices.</p></div>
+        </div>
+    </section>
+
+
+    <!-- 02 OPERATING SYSTEMS -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">02</span>
+            <h2>Operating Systems Fundamentals</h2>
+        </div>
+
+        <p>An Operating System (OS) manages computer hardware, software resources and provides services to applications and users.</p>
+
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>Kernel</h3><p>The core of an operating system that manages hardware and system resources.</p></div>
+            <div class="fundamental-card"><h3>Process</h3><p>A program currently being executed by the operating system.</p></div>
+            <div class="fundamental-card"><h3>Thread</h3><p>The smallest execution unit scheduled within a process.</p></div>
+            <div class="fundamental-card"><h3>File System</h3><p>Organizes and manages files and directories on storage devices.</p></div>
+            <div class="fundamental-card"><h3>Device Driver</h3><p>Software that enables the OS to communicate with hardware devices.</p></div>
+            <div class="fundamental-card"><h3>GUI</h3><p>Graphical User Interface that allows interaction through visual elements.</p></div>
+            <div class="fundamental-card"><h3>CLI</h3><p>Command Line Interface used to interact with a system through commands.</p></div>
+            <div class="fundamental-card"><h3>Virtual Memory</h3><p>Uses storage to extend the memory address space available to processes.</p></div>
+            <div class="fundamental-card"><h3>Booting</h3><p>The process of starting a computer and loading its operating system.</p></div>
+            <div class="fundamental-card"><h3>Multitasking</h3><p>Allows multiple processes to make progress through CPU scheduling.</p></div>
+            <div class="fundamental-card"><h3>NTFS</h3><p>Windows file system supporting permissions, journaling and large volumes.</p></div>
+            <div class="fundamental-card"><h3>EXT4</h3><p>A commonly used journaling file system in Linux.</p></div>
+        </div>
+
+        <h3>Common Operating Systems</h3>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Operating System</th><th>Common Usage</th></tr></thead>
+                <tbody>
+                    <tr><td>Windows 11</td><td>Personal computers and business desktops.</td></tr>
+                    <tr><td>Windows Server</td><td>Enterprise identity, networking and server workloads.</td></tr>
+                    <tr><td>Ubuntu</td><td>Desktop, server, development and cloud environments.</td></tr>
+                    <tr><td>Red Hat Enterprise Linux</td><td>Enterprise Linux servers and infrastructure.</td></tr>
+                    <tr><td>Rocky Linux</td><td>Enterprise-oriented Linux server environments.</td></tr>
+                    <tr><td>macOS</td><td>Apple desktop and laptop computers.</td></tr>
+                    <tr><td>Android</td><td>Mobile devices and embedded systems.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <!-- 03 WINDOWS ADMINISTRATION -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">03</span>
+            <h2>Windows Administration & Commands</h2>
+        </div>
+
+        <p>Windows administration includes managing users, applications, services, devices, security and system configuration.</p>
+
+        <h3>Important Windows CMD Commands</h3>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Command</th><th>Purpose</th></tr></thead>
+                <tbody>
+                    <tr><td><code>ipconfig /all</code></td><td>Displays detailed network configuration.</td></tr>
+                    <tr><td><code>hostname</code></td><td>Displays the computer name.</td></tr>
+                    <tr><td><code>whoami</code></td><td>Displays the current user identity.</td></tr>
+                    <tr><td><code>systeminfo</code></td><td>Displays operating system and hardware information.</td></tr>
+                    <tr><td><code>tasklist</code></td><td>Lists running processes.</td></tr>
+                    <tr><td><code>net user</code></td><td>Displays or manages local user accounts.</td></tr>
+                    <tr><td><code>net use</code></td><td>Displays or manages network connections.</td></tr>
+                    <tr><td><code>gpupdate /force</code></td><td>Refreshes Group Policy settings.</td></tr>
+                    <tr><td><code>driverquery</code></td><td>Lists installed device drivers.</td></tr>
+                    <tr><td><code>query user</code></td><td>Displays user sessions.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>Important Windows Run Commands</h3>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Command</th><th>Opens</th></tr></thead>
+                <tbody>
+                    <tr><td><code>devmgmt.msc</code></td><td>Device Manager</td></tr>
+                    <tr><td><code>diskmgmt.msc</code></td><td>Disk Management</td></tr>
+                    <tr><td><code>services.msc</code></td><td>Services Console</td></tr>
+                    <tr><td><code>eventvwr.msc</code></td><td>Event Viewer</td></tr>
+                    <tr><td><code>ncpa.cpl</code></td><td>Network Connections</td></tr>
+                    <tr><td><code>appwiz.cpl</code></td><td>Programs and Features</td></tr>
+                    <tr><td><code>msinfo32</code></td><td>System Information</td></tr>
+                    <tr><td><code>mstsc</code></td><td>Remote Desktop Connection</td></tr>
+                    <tr><td><code>control</code></td><td>Control Panel</td></tr>
+                    <tr><td><code>winver</code></td><td>Windows Version</td></tr>
+                    <tr><td><code>regedit</code></td><td>Registry Editor</td></tr>
+                    <tr><td><code>compmgmt.msc</code></td><td>Computer Management</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>PowerShell Fundamentals</h3>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Command</th><th>Purpose</th></tr></thead>
+                <tbody>
+                    <tr><td><code>Get-Help</code></td><td>Displays command help.</td></tr>
+                    <tr><td><code>Get-Process</code></td><td>Lists running processes.</td></tr>
+                    <tr><td><code>Get-Service</code></td><td>Lists Windows services.</td></tr>
+                    <tr><td><code>Get-ComputerInfo</code></td><td>Displays computer information.</td></tr>
+                    <tr><td><code>Get-NetIPConfiguration</code></td><td>Displays network configuration.</td></tr>
+                    <tr><td><code>Get-LocalUser</code></td><td>Lists local user accounts.</td></tr>
+                    <tr><td><code>Get-EventLog</code></td><td>Retrieves entries from supported event logs.</td></tr>
+                    <tr><td><code>Get-ExecutionPolicy</code></td><td>Displays the PowerShell script execution policy.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <!-- 04 LINUX AND RED HAT -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">04</span>
+            <h2>Linux & Red Hat Administration</h2>
+        </div>
+
+        <p>Linux is an open-source operating system kernel used in servers, cloud infrastructure, networking and embedded systems.</p>
+
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>RHEL</h3><p>Red Hat Enterprise Linux is an enterprise Linux distribution with commercial support options.</p></div>
+            <div class="fundamental-card"><h3>Rocky Linux</h3><p>Community enterprise Linux distribution designed for compatibility with RHEL.</p></div>
+            <div class="fundamental-card"><h3>Root User</h3><p>The superuser account with broad administrative privileges.</p></div>
+            <div class="fundamental-card"><h3>sudo</h3><p>Allows permitted users to execute commands with elevated privileges.</p></div>
+            <div class="fundamental-card"><h3>systemd</h3><p>System and service manager used by many Linux distributions.</p></div>
+            <div class="fundamental-card"><h3>RPM</h3><p>Package format and package management technology used by RHEL-based systems.</p></div>
+            <div class="fundamental-card"><h3>DNF</h3><p>Package manager used to install, update and remove software packages.</p></div>
+            <div class="fundamental-card"><h3>SELinux</h3><p>Mandatory access control security system for Linux.</p></div>
+        </div>
+
+        <h3>Daily-use Linux Commands</h3>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Command</th><th>Purpose</th></tr></thead>
+                <tbody>
+                    <tr><td><code>pwd</code></td><td>Displays the current directory.</td></tr>
+                    <tr><td><code>ls -la</code></td><td>Lists files, including hidden files.</td></tr>
+                    <tr><td><code>cd</code></td><td>Changes directory.</td></tr>
+                    <tr><td><code>mkdir</code></td><td>Creates a directory.</td></tr>
+                    <tr><td><code>touch</code></td><td>Creates an empty file or updates timestamps.</td></tr>
+                    <tr><td><code>cp</code></td><td>Copies files and directories.</td></tr>
+                    <tr><td><code>mv</code></td><td>Moves or renames files.</td></tr>
+                    <tr><td><code>rm</code></td><td>Removes files or directories.</td></tr>
+                    <tr><td><code>cat</code></td><td>Displays file contents.</td></tr>
+                    <tr><td><code>grep</code></td><td>Searches text using patterns.</td></tr>
+                    <tr><td><code>chmod</code></td><td>Changes file permissions.</td></tr>
+                    <tr><td><code>chown</code></td><td>Changes file ownership.</td></tr>
+                    <tr><td><code>df -h</code></td><td>Displays filesystem disk usage.</td></tr>
+                    <tr><td><code>free -h</code></td><td>Displays memory usage.</td></tr>
+                    <tr><td><code>ip addr</code></td><td>Displays network interface addresses.</td></tr>
+                    <tr><td><code>systemctl status</code></td><td>Displays service status.</td></tr>
+                    <tr><td><code>journalctl</code></td><td>Queries systemd journal logs.</td></tr>
+                    <tr><td><code>dnf install</code></td><td>Installs software packages.</td></tr>
+                    <tr><td><code>rpm -qa</code></td><td>Lists installed RPM packages.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>Linux File Permissions</h3>
+        <p>Linux permissions control access for the file owner, group and other users.</p>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Permission</th><th>Numeric Value</th><th>Meaning</th></tr></thead>
+                <tbody>
+                    <tr><td>Read (r)</td><td>4</td><td>Read file contents or list directory entries.</td></tr>
+                    <tr><td>Write (w)</td><td>2</td><td>Modify files or directory entries.</td></tr>
+                    <tr><td>Execute (x)</td><td>1</td><td>Execute a file or access a directory.</td></tr>
+                    <tr><td><code>chmod 755</code></td><td>755</td><td>Owner: rwx; group and others: r-x.</td></tr>
+                    <tr><td><code>chmod 644</code></td><td>644</td><td>Owner: rw-; group and others: r--.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <!-- 05 NETWORKING FUNDAMENTALS -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">05</span>
+            <h2>Networking Fundamentals</h2>
+        </div>
+
+        <p>Computer networking enables devices to exchange data and share resources through wired or wireless connections.</p>
+
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>LAN</h3><p>Local Area Network covering a limited geographical area.</p></div>
+            <div class="fundamental-card"><h3>WAN</h3><p>Wide Area Network connecting geographically separated networks.</p></div>
+            <div class="fundamental-card"><h3>MAN</h3><p>Metropolitan Area Network covering a city or metropolitan area.</p></div>
+            <div class="fundamental-card"><h3>WLAN</h3><p>Wireless Local Area Network using wireless communication.</p></div>
+            <div class="fundamental-card"><h3>IP Address</h3><p>Logical address used to identify a device on an IP network.</p></div>
+            <div class="fundamental-card"><h3>MAC Address</h3><p>Link-layer hardware address associated with a network interface.</p></div>
+            <div class="fundamental-card"><h3>Subnet Mask</h3><p>Identifies the network and host portions of an IPv4 address.</p></div>
+            <div class="fundamental-card"><h3>Default Gateway</h3><p>Router or device used to reach destinations outside the local network.</p></div>
+            <div class="fundamental-card"><h3>DNS</h3><p>Resolves domain names into IP addresses and other records.</p></div>
+            <div class="fundamental-card"><h3>DHCP</h3><p>Automatically provides IP configuration to network clients.</p></div>
+            <div class="fundamental-card"><h3>VLAN</h3><p>Logically separates a switched network into broadcast domains.</p></div>
+            <div class="fundamental-card"><h3>NAT</h3><p>Translates IP addresses between network addressing domains.</p></div>
+        </div>
+
+        <h3>OSI Model – Seven Layers</h3>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Layer</th><th>Name</th><th>Function</th></tr></thead>
+                <tbody>
+                    <tr><td>7</td><td>Application</td><td>Provides network services to applications.</td></tr>
+                    <tr><td>6</td><td>Presentation</td><td>Handles data representation, encoding and encryption functions.</td></tr>
+                    <tr><td>5</td><td>Session</td><td>Manages communication sessions.</td></tr>
+                    <tr><td>4</td><td>Transport</td><td>Provides end-to-end transport using TCP or UDP.</td></tr>
+                    <tr><td>3</td><td>Network</td><td>Handles logical addressing and routing.</td></tr>
+                    <tr><td>2</td><td>Data Link</td><td>Handles frames and link-layer addressing.</td></tr>
+                    <tr><td>1</td><td>Physical</td><td>Transmits raw bits through physical media.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>Common Networking Devices</h3>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Device</th><th>Function</th></tr></thead>
+                <tbody>
+                    <tr><td>Router</td><td>Forwards packets between IP networks.</td></tr>
+                    <tr><td>Switch</td><td>Forwards Ethernet frames within a LAN using MAC addresses.</td></tr>
+                    <tr><td>Hub</td><td>Repeats incoming signals to all ports.</td></tr>
+                    <tr><td>Access Point</td><td>Provides wireless network connectivity.</td></tr>
+                    <tr><td>Modem</td><td>Connects a network to an internet service transmission medium.</td></tr>
+                    <tr><td>Firewall</td><td>Controls traffic according to security policies.</td></tr>
+                    <tr><td>Repeater</td><td>Regenerates or repeats signals to extend coverage.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <!-- 06 PROTOCOLS AND PORTS -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">06</span>
+            <h2>Networking Protocols & Port Numbers</h2>
+        </div>
+
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Protocol</th><th>Port</th><th>Purpose</th></tr></thead>
+                <tbody>
+                    <tr><td>FTP</td><td>TCP 20, 21</td><td>File transfer.</td></tr>
+                    <tr><td>SSH</td><td>TCP 22</td><td>Secure remote shell access.</td></tr>
+                    <tr><td>Telnet</td><td>TCP 23</td><td>Unencrypted remote terminal access.</td></tr>
+                    <tr><td>SMTP</td><td>TCP 25</td><td>Email server transfer.</td></tr>
+                    <tr><td>DNS</td><td>TCP/UDP 53</td><td>Domain name resolution.</td></tr>
+                    <tr><td>DHCP</td><td>UDP 67, 68</td><td>Dynamic IP address configuration.</td></tr>
+                    <tr><td>HTTP</td><td>TCP 80</td><td>Web communication.</td></tr>
+                    <tr><td>POP3</td><td>TCP 110</td><td>Email retrieval.</td></tr>
+                    <tr><td>NTP</td><td>UDP 123</td><td>Time synchronization.</td></tr>
+                    <tr><td>IMAP</td><td>TCP 143</td><td>Email access and synchronization.</td></tr>
+                    <tr><td>SNMP</td><td>UDP 161, 162</td><td>Network management and notifications.</td></tr>
+                    <tr><td>LDAP</td><td>TCP/UDP 389</td><td>Directory service access.</td></tr>
+                    <tr><td>HTTPS</td><td>TCP 443</td><td>Secure web communication.</td></tr>
+                    <tr><td>SMB</td><td>TCP 445</td><td>Windows file and printer sharing.</td></tr>
+                    <tr><td>SMTPS Submission</td><td>TCP 587</td><td>Email submission with STARTTLS commonly used.</td></tr>
+                    <tr><td>LDAPS</td><td>TCP 636</td><td>LDAP over TLS.</td></tr>
+                    <tr><td>IMAPS</td><td>TCP 993</td><td>IMAP over TLS.</td></tr>
+                    <tr><td>POP3S</td><td>TCP 995</td><td>POP3 over TLS.</td></tr>
+                    <tr><td>RDP</td><td>TCP/UDP 3389</td><td>Remote Desktop.</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="knowledge-note">These are common default ports. Actual usage depends on configuration. DNS can use both TCP and UDP.</p>
+    </section>
+
+
+    <!-- 07 WINDOWS SERVER AND MCSA CONCEPTS -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">07</span>
+            <h2>Windows Server & MCSA Concepts</h2>
+        </div>
+
+        <p>Windows Server provides enterprise services for identity, access, networking, storage and centralized administration.</p>
+
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>Active Directory</h3><p>Directory service used to manage identities, computers and resources in a Windows domain.</p></div>
+            <div class="fundamental-card"><h3>AD DS</h3><p>Active Directory Domain Services provides centralized directory and authentication services.</p></div>
+            <div class="fundamental-card"><h3>Domain</h3><p>Logical administrative boundary for users, computers and policies.</p></div>
+            <div class="fundamental-card"><h3>Domain Controller</h3><p>Server that hosts AD DS and authenticates domain identities.</p></div>
+            <div class="fundamental-card"><h3>Organizational Unit</h3><p>Container used to organize directory objects and delegate administration.</p></div>
+            <div class="fundamental-card"><h3>Group Policy</h3><p>Centralized configuration management for users and computers.</p></div>
+            <div class="fundamental-card"><h3>DNS Server</h3><p>Resolves names and supports domain service discovery.</p></div>
+            <div class="fundamental-card"><h3>DHCP Server</h3><p>Automatically leases IP configuration to clients.</p></div>
+            <div class="fundamental-card"><h3>Forest</h3><p>Top-level AD logical structure containing one or more domains.</p></div>
+            <div class="fundamental-card"><h3>Tree</h3><p>Hierarchy of domains that share a contiguous DNS namespace.</p></div>
+            <div class="fundamental-card"><h3>FSMO Roles</h3><p>Five special AD roles that handle operations requiring a single authority.</p></div>
+            <div class="fundamental-card"><h3>File Server</h3><p>Provides centralized file storage and network sharing.</p></div>
+        </div>
+
+        <h3>Important Active Directory Terms</h3>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+                <tbody>
+                    <tr><td>LDAP</td><td>Protocol used to access and manage directory information.</td></tr>
+                    <tr><td>Kerberos</td><td>Network authentication protocol commonly used by Active Directory.</td></tr>
+                    <tr><td>Group</td><td>Collection of users or other objects for access management.</td></tr>
+                    <tr><td>GPO</td><td>Group Policy Object containing configuration settings.</td></tr>
+                    <tr><td>SYSVOL</td><td>Shared directory on domain controllers for domain public files and policies.</td></tr>
+                    <tr><td>Replication</td><td>Synchronization of directory data between domain controllers.</td></tr>
+                    <tr><td>Trust</td><td>Relationship that enables authentication across domains or forests.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="knowledge-note">
+            MCSA is a legacy Microsoft certification track. Its underlying Windows Server
+            administration concepts remain useful for learning, but MCSA should not be
+            presented as a current certification.
+        </p>
+    </section>
+
+
+    <!-- 08 SERVICE DESK -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">08</span>
+            <h2>IT Support & Service Desk</h2>
+        </div>
+
+        <p>A Service Desk is a central point of contact between users and an IT service provider.</p>
+
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>L1 Support</h3><p>First-line support handling common user requests and basic technical issues.</p></div>
+            <div class="fundamental-card"><h3>L2 Support</h3><p>Specialized technical support for issues requiring deeper investigation.</p></div>
+            <div class="fundamental-card"><h3>L3 Support</h3><p>Advanced support typically provided by engineering or product specialists.</p></div>
+            <div class="fundamental-card"><h3>Ticket</h3><p>Record used to track a user request, incident or service activity.</p></div>
+            <div class="fundamental-card"><h3>Incident</h3><p>An unplanned interruption or reduction in the quality of an IT service.</p></div>
+            <div class="fundamental-card"><h3>Service Request</h3><p>A user request for a predefined service or information.</p></div>
+            <div class="fundamental-card"><h3>Escalation</h3><p>Routing work to a higher support level or appropriate specialist team.</p></div>
+            <div class="fundamental-card"><h3>Priority</h3><p>Relative importance assigned to work, often based on impact and urgency.</p></div>
+            <div class="fundamental-card"><h3>SLA</h3><p>Agreement defining expected service levels and measurable targets.</p></div>
+            <div class="fundamental-card"><h3>Knowledge Article</h3><p>Documented information used to help resolve common requests or answer questions.</p></div>
+            <div class="fundamental-card"><h3>First Contact Resolution</h3><p>Resolving a request during the initial interaction without further follow-up.</p></div>
+            <div class="fundamental-card"><h3>CMDB</h3><p>Configuration Management Database containing records about configuration items and relationships.</p></div>
+        </div>
+
+        <h3>Common Service Desk Ticket Lifecycle</h3>
+        <p>
+            New → Assigned → In Progress → Pending / On Hold →
+            Resolved → Closed
+        </p>
+        <p class="knowledge-note">
+            Actual ticket states and workflow depend on the organization's ITSM platform and policies.
+        </p>
+    </section>
+
+
+    <!-- 09 ITSM AND ITIL -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">09</span>
+            <h2>ITSM & ITIL Fundamentals</h2>
+        </div>
+
+        <p>IT Service Management (ITSM) is the approach organizations use to design, deliver, operate and improve IT services.</p>
+
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>ITIL</h3><p>A framework of guidance and best practices for managing digital products and IT services.</p></div>
+            <div class="fundamental-card"><h3>Incident Management</h3><p>Practice focused on restoring normal service operation as quickly as practical.</p></div>
+            <div class="fundamental-card"><h3>Problem Management</h3><p>Practice focused on managing causes and reducing the likelihood and impact of incidents.</p></div>
+            <div class="fundamental-card"><h3>Change Enablement</h3><p>Practice for assessing and authorizing changes while managing risk.</p></div>
+            <div class="fundamental-card"><h3>Service Request Management</h3><p>Practice for handling predefined user service requests effectively.</p></div>
+            <div class="fundamental-card"><h3>Knowledge Management</h3><p>Practice for maintaining useful information and making it available to people.</p></div>
+            <div class="fundamental-card"><h3>Service Level Management</h3><p>Practice for setting clear business-based service targets.</p></div>
+            <div class="fundamental-card"><h3>Continual Improvement</h3><p>Ongoing identification and implementation of service improvements.</p></div>
+            <div class="fundamental-card"><h3>Configuration Management</h3><p>Maintains reliable information about services and their configuration items.</p></div>
+            <div class="fundamental-card"><h3>Availability Management</h3><p>Ensures services meet agreed availability needs.</p></div>
+            <div class="fundamental-card"><h3>Service Desk Practice</h3><p>Provides a communication channel between users and the service provider.</p></div>
+            <div class="fundamental-card"><h3>Service Catalogue</h3><p>Structured information about services available to users and customers.</p></div>
+        </div>
+
+        <h3>Important ITSM Metrics</h3>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Metric</th><th>Meaning</th></tr></thead>
+                <tbody>
+                    <tr><td>MTTR</td><td>Mean Time to Repair or Restore, depending on the defined metric.</td></tr>
+                    <tr><td>MTBF</td><td>Mean Time Between Failures.</td></tr>
+                    <tr><td>FCR</td><td>First Contact Resolution rate.</td></tr>
+                    <tr><td>SLA Compliance</td><td>Percentage of work meeting agreed service targets.</td></tr>
+                    <tr><td>Backlog</td><td>Work items awaiting action or completion.</td></tr>
+                    <tr><td>CSAT</td><td>Customer Satisfaction score.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <!-- 10 CLOUD COMPUTING -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">10</span>
+            <h2>Cloud Computing Fundamentals</h2>
+        </div>
+
+        <p>Cloud computing provides on-demand access to computing resources such as servers, storage, databases and networking over a network.</p>
+
+        <h3>Cloud Service Models</h3>
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>IaaS</h3><p>Infrastructure as a Service provides virtualized computing, storage and networking resources.</p><p><strong>Example:</strong> Azure Virtual Machines.</p></div>
+            <div class="fundamental-card"><h3>PaaS</h3><p>Platform as a Service provides a managed platform to build and deploy applications.</p><p><strong>Example:</strong> Azure App Service.</p></div>
+            <div class="fundamental-card"><h3>SaaS</h3><p>Software as a Service delivers ready-to-use applications over the internet.</p><p><strong>Example:</strong> Microsoft 365.</p></div>
+        </div>
+
+        <h3>Cloud Deployment Models</h3>
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>Public Cloud</h3><p>Cloud services delivered over shared provider infrastructure.</p></div>
+            <div class="fundamental-card"><h3>Private Cloud</h3><p>Cloud infrastructure dedicated to one organization.</p></div>
+            <div class="fundamental-card"><h3>Hybrid Cloud</h3><p>Combines private infrastructure with public cloud services.</p></div>
+            <div class="fundamental-card"><h3>Community Cloud</h3><p>Infrastructure shared by organizations with common requirements.</p></div>
+        </div>
+
+        <h3>Important Cloud Concepts</h3>
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>Scalability</h3><p>Ability to increase or decrease resources to meet demand.</p></div>
+            <div class="fundamental-card"><h3>Elasticity</h3><p>Ability to dynamically adjust resources according to workload demand.</p></div>
+            <div class="fundamental-card"><h3>High Availability</h3><p>Designing services to remain accessible with minimal interruption.</p></div>
+            <div class="fundamental-card"><h3>Fault Tolerance</h3><p>Ability to continue operating when components fail.</p></div>
+            <div class="fundamental-card"><h3>Serverless</h3><p>Cloud execution model where the provider manages much of the underlying infrastructure.</p></div>
+            <div class="fundamental-card"><h3>Shared Responsibility</h3><p>Security duties are divided between the cloud provider and customer.</p></div>
+        </div>
+    </section>
+
+
+    <!-- 11 MICROSOFT AZURE -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">11</span>
+            <h2>Microsoft Azure Services</h2>
+        </div>
+
+        <p>Microsoft Azure is a cloud computing platform offering infrastructure, application, data, networking and management services.</p>
+
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Category</th><th>Azure Service</th><th>Purpose</th></tr></thead>
+                <tbody>
+                    <tr><td>Compute</td><td>Azure Virtual Machines</td><td>Runs virtual servers in the cloud.</td></tr>
+                    <tr><td>Compute</td><td>Azure App Service</td><td>Hosts web applications and APIs.</td></tr>
+                    <tr><td>Compute</td><td>Azure Functions</td><td>Runs event-driven serverless code.</td></tr>
+                    <tr><td>Compute</td><td>Azure Kubernetes Service</td><td>Managed Kubernetes container orchestration.</td></tr>
+                    <tr><td>Storage</td><td>Blob Storage</td><td>Stores unstructured object data.</td></tr>
+                    <tr><td>Storage</td><td>Azure Files</td><td>Provides managed file shares.</td></tr>
+                    <tr><td>Storage</td><td>Managed Disks</td><td>Block storage for Azure virtual machines.</td></tr>
+                    <tr><td>Database</td><td>Azure SQL Database</td><td>Managed relational database service.</td></tr>
+                    <tr><td>Networking</td><td>Virtual Network</td><td>Provides private network connectivity in Azure.</td></tr>
+                    <tr><td>Networking</td><td>VPN Gateway</td><td>Provides encrypted network connectivity.</td></tr>
+                    <tr><td>Networking</td><td>Load Balancer</td><td>Distributes network traffic across backend resources.</td></tr>
+                    <tr><td>Identity</td><td>Microsoft Entra ID</td><td>Cloud identity and access management.</td></tr>
+                    <tr><td>Management</td><td>Azure Monitor</td><td>Collects and analyzes monitoring data.</td></tr>
+                    <tr><td>Security</td><td>Microsoft Defender for Cloud</td><td>Cloud security posture management and workload protection.</td></tr>
+                    <tr><td>Governance</td><td>Azure Policy</td><td>Enforces organizational standards and compliance requirements.</td></tr>
+                    <tr><td>Governance</td><td>Azure RBAC</td><td>Controls access to Azure resources through roles.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>Azure Resource Hierarchy</h3>
+        <p>
+            Management Groups → Subscriptions → Resource Groups → Resources
+        </p>
+    </section>
+
+
+    <!-- 12 VIRTUALIZATION -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">12</span>
+            <h2>Virtualization & Containers</h2>
+        </div>
+
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>Virtualization</h3><p>Technology that creates virtual versions of computing resources.</p></div>
+            <div class="fundamental-card"><h3>Hypervisor</h3><p>Software layer that creates and manages virtual machines.</p></div>
+            <div class="fundamental-card"><h3>Type 1 Hypervisor</h3><p>Runs directly on physical hardware.</p></div>
+            <div class="fundamental-card"><h3>Type 2 Hypervisor</h3><p>Runs as an application on a host operating system.</p></div>
+            <div class="fundamental-card"><h3>Virtual Machine</h3><p>Software-based computer with virtual CPU, memory, storage and networking.</p></div>
+            <div class="fundamental-card"><h3>Snapshot</h3><p>Captures a point-in-time state of a virtual machine or its disks, depending on platform.</p></div>
+            <div class="fundamental-card"><h3>Container</h3><p>Isolated application environment sharing the host operating system kernel.</p></div>
+            <div class="fundamental-card"><h3>Docker</h3><p>Platform for building, distributing and running containers.</p></div>
+            <div class="fundamental-card"><h3>Kubernetes</h3><p>Platform for orchestrating containerized applications.</p></div>
+            <div class="fundamental-card"><h3>Virtual Switch</h3><p>Software-based switch connecting virtual machines and networks.</p></div>
+        </div>
+    </section>
+
+
+    <!-- 13 SECURITY AND FIREWALL -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">13</span>
+            <h2>Cybersecurity & Firewall Fundamentals</h2>
+        </div>
+
+        <p>Cybersecurity protects systems, networks, applications and data from unauthorized access, misuse and disruption.</p>
+
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>Confidentiality</h3><p>Ensures information is accessible only to authorized entities.</p></div>
+            <div class="fundamental-card"><h3>Integrity</h3><p>Protects information against unauthorized modification.</p></div>
+            <div class="fundamental-card"><h3>Availability</h3><p>Ensures systems and data are accessible when required.</p></div>
+            <div class="fundamental-card"><h3>Authentication</h3><p>Verifies the identity of a user or system.</p></div>
+            <div class="fundamental-card"><h3>Authorization</h3><p>Determines what an authenticated identity is permitted to access.</p></div>
+            <div class="fundamental-card"><h3>MFA</h3><p>Uses two or more different authentication factors.</p></div>
+            <div class="fundamental-card"><h3>Encryption</h3><p>Transforms readable information into protected ciphertext.</p></div>
+            <div class="fundamental-card"><h3>VPN</h3><p>Creates a protected tunnel across an untrusted network.</p></div>
+            <div class="fundamental-card"><h3>Least Privilege</h3><p>Gives users and services only the access they need.</p></div>
+            <div class="fundamental-card"><h3>Antivirus / EDR</h3><p>Tools used to detect, prevent and respond to malicious activity.</p></div>
+            <div class="fundamental-card"><h3>Phishing</h3><p>Fraudulent communication intended to steal information or gain access.</p></div>
+            <div class="fundamental-card"><h3>Zero Trust</h3><p>Security approach based on continuously verifying access rather than trusting by network location.</p></div>
+        </div>
+
+        <h3>Firewall Types</h3>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Firewall Type</th><th>Purpose</th></tr></thead>
+                <tbody>
+                    <tr><td>Packet Filtering</td><td>Filters traffic based on packet header information.</td></tr>
+                    <tr><td>Stateful Firewall</td><td>Tracks connection state when evaluating traffic.</td></tr>
+                    <tr><td>Proxy Firewall</td><td>Acts as an intermediary for network communication.</td></tr>
+                    <tr><td>NGFW</td><td>Next-Generation Firewall with advanced inspection and security capabilities.</td></tr>
+                    <tr><td>Host-based Firewall</td><td>Protects an individual computer or server.</td></tr>
+                    <tr><td>Network Firewall</td><td>Controls traffic between network segments.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <!-- 14 BACKUP AND MONITORING -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">14</span>
+            <h2>Backup, Monitoring & Logging</h2>
+        </div>
+
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>Full Backup</h3><p>Copies all selected data during each backup operation.</p></div>
+            <div class="fundamental-card"><h3>Incremental Backup</h3><p>Copies data changed since the last backup of any type.</p></div>
+            <div class="fundamental-card"><h3>Differential Backup</h3><p>Copies data changed since the last full backup.</p></div>
+            <div class="fundamental-card"><h3>RPO</h3><p>Recovery Point Objective defines the maximum acceptable data loss measured in time.</p></div>
+            <div class="fundamental-card"><h3>RTO</h3><p>Recovery Time Objective defines the target time to restore a service.</p></div>
+            <div class="fundamental-card"><h3>Disaster Recovery</h3><p>Plans and processes for restoring IT services after disruptive events.</p></div>
+            <div class="fundamental-card"><h3>Monitoring</h3><p>Collecting system and service measurements to understand health and performance.</p></div>
+            <div class="fundamental-card"><h3>Logging</h3><p>Recording events and activities for analysis, auditing and investigation.</p></div>
+            <div class="fundamental-card"><h3>SIEM</h3><p>Collects and analyzes security events from multiple sources.</p></div>
+            <div class="fundamental-card"><h3>Alert</h3><p>Notification generated when a defined condition or threshold is met.</p></div>
+        </div>
+
+        <h3>Common Monitoring Tools</h3>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Tool</th><th>Common Use</th></tr></thead>
+                <tbody>
+                    <tr><td>Windows Event Viewer</td><td>View Windows system and application events.</td></tr>
+                    <tr><td>Performance Monitor</td><td>Monitor Windows performance counters.</td></tr>
+                    <tr><td>Task Manager</td><td>View processes and resource utilization.</td></tr>
+                    <tr><td>Azure Monitor</td><td>Monitor Azure resources and applications.</td></tr>
+                    <tr><td>Nagios</td><td>Infrastructure and service monitoring.</td></tr>
+                    <tr><td>Grafana</td><td>Dashboards and visualization of metrics.</td></tr>
+                    <tr><td>Splunk</td><td>Search and analyze machine-generated data.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <!-- 15 ARTIFICIAL INTELLIGENCE -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">15</span>
+            <h2>Artificial Intelligence & Automation</h2>
+        </div>
+
+        <p>Artificial Intelligence (AI) refers to computer systems performing tasks that typically require human-like capabilities such as learning, reasoning, prediction and language understanding.</p>
+
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>Artificial Intelligence</h3><p>Broad field focused on creating systems that perform intelligent tasks.</p></div>
+            <div class="fundamental-card"><h3>Machine Learning</h3><p>AI approach where models learn patterns from data.</p></div>
+            <div class="fundamental-card"><h3>Deep Learning</h3><p>Machine learning using multi-layer neural networks.</p></div>
+            <div class="fundamental-card"><h3>Generative AI</h3><p>AI systems that generate text, images, audio, code or other content.</p></div>
+            <div class="fundamental-card"><h3>LLM</h3><p>Large Language Model trained to understand and generate language.</p></div>
+            <div class="fundamental-card"><h3>NLP</h3><p>Natural Language Processing enables computers to process human language.</p></div>
+            <div class="fundamental-card"><h3>Prompt Engineering</h3><p>Designing instructions and context to guide AI model outputs.</p></div>
+            <div class="fundamental-card"><h3>AI Agent</h3><p>System that can use tools and perform tasks toward a defined goal.</p></div>
+            <div class="fundamental-card"><h3>Automation</h3><p>Using scripts or software to perform repetitive tasks with less manual effort.</p></div>
+            <div class="fundamental-card"><h3>RAG</h3><p>Retrieval-Augmented Generation combines retrieved information with model generation.</p></div>
+            <div class="fundamental-card"><h3>Model Training</h3><p>Process of adjusting model parameters using data.</p></div>
+            <div class="fundamental-card"><h3>Inference</h3><p>Using a trained model to generate predictions or outputs.</p></div>
+        </div>
+
+        <h3>AI Applications in IT Support</h3>
+        <ul>
+            <li>Summarizing service desk tickets.</li>
+            <li>Drafting knowledge base articles.</li>
+            <li>Generating PowerShell and Linux command examples.</li>
+            <li>Classifying and routing support requests.</li>
+            <li>Creating scripts for repetitive administrative tasks.</li>
+            <li>Analyzing logs and identifying patterns for further investigation.</li>
+        </ul>
+
+        <p class="knowledge-note">
+            AI-generated technical instructions should be validated before being used
+            in production environments. Avoid sharing passwords, private keys or
+            confidential company information with unapproved AI tools.
+        </p>
+    </section>
+
+
+    <!-- 16 DATABASES AND IT TOOLS -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">16</span>
+            <h2>Databases & IT Management Tools</h2>
+        </div>
+
+        <h3>Database Fundamentals</h3>
+        <div class="fundamentals-grid">
+            <div class="fundamental-card"><h3>Database</h3><p>Organized collection of data stored for access and management.</p></div>
+            <div class="fundamental-card"><h3>DBMS</h3><p>Database Management System used to create, manage and access databases.</p></div>
+            <div class="fundamental-card"><h3>RDBMS</h3><p>Database system that organizes data into related tables.</p></div>
+            <div class="fundamental-card"><h3>SQL</h3><p>Structured Query Language used to work with relational databases.</p></div>
+            <div class="fundamental-card"><h3>Primary Key</h3><p>Column or set of columns that uniquely identifies a table row.</p></div>
+            <div class="fundamental-card"><h3>Foreign Key</h3><p>Column or set of columns that references a key in another table.</p></div>
+            <div class="fundamental-card"><h3>Backup</h3><p>Copy of data maintained for recovery and continuity.</p></div>
+            <div class="fundamental-card"><h3>Transaction</h3><p>Logical unit of database work.</p></div>
+        </div>
+
+        <h3>Common SQL Commands</h3>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Command</th><th>Purpose</th></tr></thead>
+                <tbody>
+                    <tr><td><code>SELECT</code></td><td>Retrieves data from a table.</td></tr>
+                    <tr><td><code>INSERT</code></td><td>Adds new rows.</td></tr>
+                    <tr><td><code>UPDATE</code></td><td>Modifies existing rows.</td></tr>
+                    <tr><td><code>DELETE</code></td><td>Removes rows.</td></tr>
+                    <tr><td><code>CREATE</code></td><td>Creates database objects.</td></tr>
+                    <tr><td><code>ALTER</code></td><td>Changes database object structure.</td></tr>
+                    <tr><td><code>DROP</code></td><td>Removes database objects.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>Common ITSM & IT Support Tools</h3>
+        <div class="knowledge-table-wrapper">
+            <table class="knowledge-table">
+                <thead><tr><th>Tool</th><th>Common Use</th></tr></thead>
+                <tbody>
+                    <tr><td>ServiceNow</td><td>ITSM, incident, request and change management.</td></tr>
+                    <tr><td>Jira Service Management</td><td>Service desk and IT service management.</td></tr>
+                    <tr><td>Zoho Desk</td><td>Customer support ticket management.</td></tr>
+                    <tr><td>Microsoft Intune</td><td>Endpoint and device management.</td></tr>
+                    <tr><td>Microsoft Entra ID</td><td>Identity and access management.</td></tr>
+                    <tr><td>AnyDesk</td><td>Remote desktop access and support.</td></tr>
+                    <tr><td>PuTTY</td><td>SSH and other remote terminal connections.</td></tr>
+                    <tr><td>Wireshark</td><td>Network packet capture and analysis.</td></tr>
+                    <tr><td>Packet Tracer</td><td>Network simulation and learning.</td></tr>
+                    <tr><td>VirtualBox</td><td>Desktop virtualization.</td></tr>
+                    <tr><td>VMware</td><td>Virtualization and infrastructure technologies.</td></tr>
+                    <tr><td>Rufus</td><td>Creates bootable USB installation media.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <!-- 17 USEFUL OFFICIAL RESOURCES -->
+    <section class="knowledge-section">
+        <div class="knowledge-section-heading">
+            <span class="knowledge-number">17</span>
+            <h2>Useful IT Learning Resources</h2>
+        </div>
+
+        <div class="fundamentals-grid">
+
+            <div class="fundamental-card">
+                <h3>Microsoft Learn</h3>
+                <p>Official Microsoft technical documentation and learning paths.</p>
+                <a href="https://learn.microsoft.com/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>Windows Documentation</h3>
+                <p>Windows client and administration documentation.</p>
+                <a href="https://learn.microsoft.com/en-us/windows/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>PowerShell Documentation</h3>
+                <p>Official PowerShell guides, commands and reference.</p>
+                <a href="https://learn.microsoft.com/en-us/powershell/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>Azure Documentation</h3>
+                <p>Azure services, architecture and administration.</p>
+                <a href="https://learn.microsoft.com/en-us/azure/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>Microsoft 365</h3>
+                <p>Microsoft 365 support, administration and learning.</p>
+                <a href="https://learn.microsoft.com/en-us/microsoft-365/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>Red Hat Documentation</h3>
+                <p>Official RHEL documentation and administration guides.</p>
+                <a href="https://docs.redhat.com/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>Linux Documentation</h3>
+                <p>Linux kernel documentation and technical resources.</p>
+                <a href="https://www.kernel.org/doc/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>Cisco Networking Academy</h3>
+                <p>Networking, cybersecurity and IT learning resources.</p>
+                <a href="https://www.netacad.com/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>PeopleCert ITIL</h3>
+                <p>Official ITIL framework and qualification information.</p>
+                <a href="https://www.peoplecert.org/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>NIST Cybersecurity</h3>
+                <p>Cybersecurity frameworks and security guidance.</p>
+                <a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>NIST AI Resources</h3>
+                <p>AI risk management and trustworthy AI resources.</p>
+                <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>Docker Documentation</h3>
+                <p>Container fundamentals and Docker documentation.</p>
+                <a href="https://docs.docker.com/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>Kubernetes Documentation</h3>
+                <p>Container orchestration concepts and administration.</p>
+                <a href="https://kubernetes.io/docs/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>Wireshark Documentation</h3>
+                <p>Network protocol analysis and packet capture guides.</p>
+                <a href="https://www.wireshark.org/docs/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>Python Documentation</h3>
+                <p>Python language reference and tutorials.</p>
+                <a href="https://docs.python.org/3/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+            <div class="fundamental-card">
+                <h3>Git Documentation</h3>
+                <p>Version control and Git reference guides.</p>
+                <a href="https://git-scm.com/doc" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- KNOWLEDGE BASE NOTE -->
+    <section class="knowledge-section">
+        <p class="knowledge-note">
+            This Knowledge Base is an educational technical reference.
+            Commands, configurations and service capabilities can vary by
+            operating system version, environment and organization.
+            Always refer to official product documentation for current details.
+        </p>
+    </section>
+
+</main>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>
+            © <span id="currentYear"></span>
+            Nayan Tadas. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="main.js"></script>
+
+</body>
+</html>
