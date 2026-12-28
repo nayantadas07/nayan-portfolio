@@ -1,0 +1,1200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT Bug Smash | Nayan's Arcade</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg:#070b16;
+    --panel:#10192b;
+    --panel2:#17243a;
+    --blue:#00d9ff;
+    --purple:#9b72ff;
+    --green:#35ff9c;
+    --red:#ff4267;
+    --gold:#ffd84d;
+    --text:#f4f7ff;
+    --muted:#91a1bd;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    background:var(--bg);
+    color:var(--text);
+    font-family:Poppins,sans-serif;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+body::before {
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:-1;
+    background:
+        radial-gradient(circle at 10% 10%,#12365c66,transparent 35%),
+        radial-gradient(circle at 90% 90%,#6d28d955,transparent 35%);
+}
+
+header {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:20px 6%;
+    border-bottom:1px solid #ffffff12;
+}
+
+.logo {
+    font-family:Orbitron,sans-serif;
+    font-size:17px;
+    font-weight:800;
+    color:var(--blue);
+}
+
+.logo span {
+    color:white;
+}
+
+.back {
+    text-decoration:none;
+    color:var(--muted);
+    font-size:12px;
+}
+
+.back:hover {
+    color:var(--blue);
+}
+
+.container {
+    width:min(1100px,94%);
+    margin:30px auto;
+}
+
+.hero {
+    text-align:center;
+    margin-bottom:28px;
+}
+
+.tag {
+    display:inline-block;
+    padding:7px 15px;
+    border:1px solid #00d9ff44;
+    border-radius:30px;
+    color:var(--blue);
+    font-size:10px;
+    letter-spacing:2px;
+    background:#00d9ff0b;
+    margin-bottom:15px;
+}
+
+h1 {
+    font-family:Orbitron,sans-serif;
+    font-size:clamp(27px,5vw,45px);
+    font-weight:800;
+}
+
+h1 span {
+    color:var(--blue);
+    text-shadow:0 0 25px #00d9ff55;
+}
+
+.hero p {
+    color:var(--muted);
+    font-size:13px;
+    margin-top:12px;
+}
+
+.panel {
+    background:var(--panel);
+    border:1px solid #ffffff12;
+    border-radius:18px;
+    padding:22px;
+    box-shadow:0 15px 50px #0005;
+}
+
+.setup {
+    max-width:620px;
+    margin:0 auto 25px;
+}
+
+.panel-title {
+    font-family:Orbitron,sans-serif;
+    font-size:17px;
+    margin-bottom:18px;
+}
+
+label {
+    display:block;
+    color:var(--muted);
+    font-size:12px;
+    margin-bottom:8px;
+}
+
+input,select {
+    width:100%;
+    padding:13px;
+    border-radius:10px;
+    background:#080f1d;
+    border:1px solid #ffffff20;
+    color:white;
+    font-family:Poppins,sans-serif;
+    outline:none;
+}
+
+input:focus,select:focus {
+    border-color:var(--blue);
+    box-shadow:0 0 0 3px #00d9ff12;
+}
+
+.field {
+    margin-bottom:17px;
+}
+
+.grid2 {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+}
+
+.difficulty-info {
+    color:var(--muted);
+    font-size:11px;
+    line-height:1.7;
+    margin-top:8px;
+}
+
+button {
+    cursor:pointer;
+    font-family:Poppins,sans-serif;
+    border:none;
+    transition:.2s;
+}
+
+button:disabled {
+    opacity:.45;
+    cursor:not-allowed;
+}
+
+.primary {
+    width:100%;
+    background:linear-gradient(100deg,var(--blue),#638cff);
+    color:#06101d;
+    padding:14px;
+    border-radius:10px;
+    font-weight:800;
+    box-shadow:0 0 25px #00d9ff25;
+}
+
+.primary:hover {
+    transform:translateY(-2px);
+    box-shadow:0 0 30px #00d9ff55;
+}
+
+.stats {
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.stat {
+    background:var(--panel);
+    border:1px solid #ffffff12;
+    border-radius:13px;
+    padding:14px 5px;
+    text-align:center;
+}
+
+.stat small {
+    display:block;
+    font-size:9px;
+    color:var(--muted);
+    letter-spacing:1px;
+    margin-bottom:7px;
+}
+
+.stat strong {
+    font-family:Orbitron,sans-serif;
+    font-size:clamp(14px,2.5vw,22px);
+}
+
+#score {color:var(--blue)}
+#time {color:var(--green)}
+#lives {color:var(--red)}
+#level {color:var(--purple)}
+#combo {color:var(--gold)}
+
+.game-shell {
+    background:var(--panel);
+    padding:15px;
+    border:1px solid #ffffff14;
+    border-radius:18px;
+}
+
+.game-top {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:3px 5px 13px;
+    color:var(--muted);
+    font-size:11px;
+}
+
+.status {
+    color:var(--green);
+}
+
+.progress {
+    height:5px;
+    background:#ffffff10;
+    border-radius:10px;
+    overflow:hidden;
+    margin-bottom:12px;
+}
+
+.progress div {
+    height:100%;
+    width:100%;
+    background:var(--green);
+    transition:width .3s;
+}
+
+.arena {
+    position:relative;
+    height:440px;
+    overflow:hidden;
+    border-radius:13px;
+    border:1px solid #00d9ff22;
+    background:
+        linear-gradient(#0a1425ee,#0a1425ee),
+        repeating-linear-gradient(0deg,transparent 0 39px,#00d9ff12 40px),
+        repeating-linear-gradient(90deg,transparent 0 39px,#00d9ff12 40px);
+    touch-action:manipulation;
+}
+
+.arena::before {
+    content:"BUG HUNT ZONE";
+    position:absolute;
+    top:13px;
+    left:14px;
+    font-family:Orbitron;
+    font-size:10px;
+    color:#ffffff19;
+    letter-spacing:3px;
+}
+
+.bug {
+    position:absolute;
+    width:62px;
+    height:62px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:36px;
+    border-radius:50%;
+    border:1px solid #00d9ff55;
+    background:#192c44;
+    cursor:crosshair;
+    user-select:none;
+    animation:appear .16s ease-out,float .7s ease-in-out infinite alternate;
+    filter:drop-shadow(0 0 9px #00d9ff33);
+    z-index:2;
+}
+
+.bug.gold {
+    border-color:var(--gold);
+    background:#493716;
+    filter:drop-shadow(0 0 13px #ffd84d99);
+}
+
+.bug.bomb {
+    border-color:var(--red);
+    background:#491c2c;
+    filter:drop-shadow(0 0 13px #ff426766);
+}
+
+.bug.speed {
+    border-color:#35ff9c;
+    background:#133e32;
+}
+
+.bug.freeze {
+    border-color:#64aaff;
+    background:#172d50;
+}
+
+@keyframes appear {
+    from {transform:scale(0)}
+    to {transform:scale(1)}
+}
+
+@keyframes float {
+    from {margin-top:-3px}
+    to {margin-top:3px}
+}
+
+.pop {
+    position:absolute;
+    pointer-events:none;
+    font-family:Orbitron;
+    font-size:23px;
+    font-weight:800;
+    z-index:5;
+    animation:rise .7s forwards;
+}
+
+@keyframes rise {
+    to {transform:translateY(-45px);opacity:0}
+}
+
+.overlay {
+    position:absolute;
+    inset:0;
+    background:#070b16ed;
+    backdrop-filter:blur(7px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    z-index:10;
+}
+
+.overlay-content {
+    max-width:400px;
+}
+
+.big-emoji {
+    font-size:65px;
+    margin-bottom:14px;
+}
+
+.overlay h2 {
+    font-family:Orbitron;
+    font-size:clamp(22px,4vw,31px);
+    margin-bottom:12px;
+}
+
+.overlay p {
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.controls {
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    padding:15px 0 3px;
+}
+
+.secondary {
+    background:var(--panel2);
+    border:1px solid #ffffff14;
+    color:white;
+    padding:10px 18px;
+    border-radius:9px;
+    font-size:12px;
+}
+
+.secondary:hover {
+    border-color:var(--blue);
+}
+
+.lower {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:17px;
+    margin-top:22px;
+}
+
+.section-title {
+    font-family:Orbitron;
+    font-size:15px;
+    margin-bottom:15px;
+}
+
+.leaderboard {
+    width:100%;
+    border-collapse:collapse;
+    font-size:11px;
+}
+
+.leaderboard th {
+    color:var(--muted);
+    font-weight:500;
+    text-align:left;
+    padding:10px 5px;
+    border-bottom:1px solid #ffffff14;
+}
+
+.leaderboard td {
+    padding:11px 5px;
+    border-bottom:1px solid #ffffff0b;
+}
+
+.leaderboard td:last-child {
+    color:var(--blue);
+    font-family:Orbitron;
+    font-size:10px;
+}
+
+.rank {
+    color:var(--gold);
+}
+
+.rules {
+    display:grid;
+    gap:12px;
+}
+
+.rule {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:12px;
+}
+
+.rule-icon {
+    width:38px;
+    height:38px;
+    display:grid;
+    place-items:center;
+    background:#ffffff09;
+    border-radius:10px;
+    font-size:23px;
+    flex-shrink:0;
+}
+
+.rule p {
+    color:var(--muted);
+    font-size:10px;
+    margin-top:3px;
+}
+
+footer {
+    text-align:center;
+    padding:35px 15px;
+    font-size:11px;
+    color:#65758e;
+}
+
+footer span {
+    color:var(--blue);
+}
+
+@media(max-width:650px) {
+    header {padding:17px 5%}
+    .logo {font-size:13px}
+    .container {margin:23px auto}
+    .stats {gap:6px}
+    .stat {padding:12px 3px}
+    .stat small {font-size:8px}
+    .arena {height:390px}
+    .bug {width:55px;height:55px;font-size:32px}
+    .lower {grid-template-columns:1fr}
+    .panel {padding:17px}
+}
+
+@media(max-width:400px) {
+    .grid2 {grid-template-columns:1fr}
+    .stats {grid-template-columns:repeat(3,1fr)}
+    .stat:nth-child(4),.stat:nth-child(5) {
+        grid-column:span 1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NAYAN<span>.IT</span> / ARCADE</div>
+    <a class="back" href="index.html">← Back to Portfolio</a>
+</header>
+
+<div class="container">
+
+    <div class="hero">
+        <div class="tag">⚡ ARCADE CHALLENGE</div>
+        <h1>IT BUG <span>SMASH!</span></h1>
+        <p>Smash the bugs. Save the system. Become the ultimate Bug Slayer!</p>
+    </div>
+
+    <div class="panel setup" id="setup">
+        <div class="panel-title">🎮 PLAYER SETUP</div>
+
+        <div class="field">
+            <label for="playerName">YOUR PLAYER NAME *</label>
+            <input id="playerName" maxlength="16" placeholder="Enter your name..." autocomplete="nickname">
+        </div>
+
+        <div class="grid2">
+            <div class="field">
+                <label for="difficulty">DIFFICULTY</label>
+                <select id="difficulty">
+                    <option value="easy">Easy — Beginner</option>
+                    <option value="medium" selected>Medium — Hacker</option>
+                    <option value="hard">Hard — Pro</option>
+                    <option value="insane">Insane — Bug Slayer</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="startingLevel">STARTING LEVEL</label>
+                <select id="startingLevel">
+                    <option value="1">Level 1</option>
+                    <option value="2">Level 2</option>
+                    <option value="3">Level 3</option>
+                    <option value="4">Level 4</option>
+                    <option value="5">Level 5</option>
+                    <option value="6">Level 6</option>
+                    <option value="7">Level 7</option>
+                    <option value="8">Level 8</option>
+                    <option value="9">Level 9</option>
+                    <option value="10">Level 10</option>
+                </select>
+            </div>
+        </div>
+
+        <p class="difficulty-info" id="difficultyInfo">
+            Medium: Balanced speed, challenge and bonus bugs.
+        </p>
+
+        <button class="primary" id="startBtn">🚀 START BUG HUNT</button>
+    </div>
+
+    <div class="stats">
+        <div class="stat">
+            <small>SCORE</small>
+            <strong id="score">0000</strong>
+        </div>
+        <div class="stat">
+            <small>TIME</small>
+            <strong id="time">45</strong>
+        </div>
+        <div class="stat">
+            <small>LIVES</small>
+            <strong id="lives">❤️❤️❤️</strong>
+        </div>
+        <div class="stat">
+            <small>LEVEL</small>
+            <strong id="level">1</strong>
+        </div>
+        <div class="stat">
+            <small>COMBO</small>
+            <strong id="combo">x1</strong>
+        </div>
+    </div>
+
+    <div class="game-shell">
+        <div class="game-top">
+            <span>● <span class="status" id="status">SYSTEM READY</span></span>
+            <span id="playerDisplay">PLAYER: --</span>
+        </div>
+
+        <div class="progress">
+            <div id="timeBar"></div>
+        </div>
+
+        <div class="arena" id="arena">
+            <div class="overlay" id="overlay">
+                <div class="overlay-content">
+                    <div class="big-emoji">🖥️</div>
+                    <h2>READY TO <span style="color:#00d9ff">SMASH?</span></h2>
+                    <p>
+                        Enter your player name and choose your difficulty.<br>
+                        Smash bugs, avoid bombs and beat the high score!
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="secondary" id="pauseBtn" disabled>⏸ Pause</button>
+            <button class="secondary" id="soundBtn">🔊 Sound ON</button>
+            <button class="secondary" id="restartBtn">↻ Restart</button>
+        </div>
+    </div>
+
+    <div class="lower">
+        <div class="panel">
+            <div class="section-title">🏆 LOCAL LEADERBOARD</div>
+            <p style="color:var(--muted);font-size:10px;margin-bottom:12px">
+                Top scores saved on this browser and device.
+            </p>
+
+            <table class="leaderboard">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>PLAYER</th>
+                        <th>DIFFICULTY</th>
+                        <th>SCORE</th>
+                    </tr>
+                </thead>
+                <tbody id="leaderboard">
+                    <tr><td colspan="4">No scores yet. Start playing!</td></tr>
+                </tbody>
+            </table>
+
+            <p id="bestInfo" style="margin-top:15px;color:var(--gold);font-size:11px">
+                Your personal best: 0
+            </p>
+        </div>
+
+        <div class="panel">
+            <div class="section-title">🐛 BUG DATABASE</div>
+
+            <div class="rules">
+                <div class="rule">
+                    <div class="rule-icon">🐛</div>
+                    <div><strong>Normal Bug +10</strong><p>Smash regular bugs to earn points.</p></div>
+                </div>
+                <div class="rule">
+                    <div class="rule-icon">🌟</div>
+                    <div><strong>Golden Bug +50</strong><p>Rare bonus bug. Grab it fast!</p></div>
+                </div>
+                <div class="rule">
+                    <div class="rule-icon">💣</div>
+                    <div><strong>Virus Bomb</strong><p>Click it and lose one life.</p></div>
+                </div>
+                <div class="rule">
+                    <div class="rule-icon">⚡</div>
+                    <div><strong>Speed Bug +25</strong><p>Fast moving bug worth extra points.</p></div>
+                </div>
+                <div class="rule">
+                    <div class="rule-icon">❄️</div>
+                    <div><strong>Freeze Bug +20</strong><p>Smash it to slow the bug spawn rate briefly.</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    Built for fun by <span>Nayan Tadas</span> | IT Bug Smash Arcade
+</footer>
+
+<script>
+const arena = document.getElementById("arena");
+const overlay = document.getElementById("overlay");
+
+const scoreEl = document.getElementById("score");
+const timeEl = document.getElementById("time");
+const livesEl = document.getElementById("lives");
+const levelEl = document.getElementById("level");
+const comboEl = document.getElementById("combo");
+const statusEl = document.getElementById("status");
+const timeBar = document.getElementById("timeBar");
+
+const nameInput = document.getElementById("playerName");
+const difficultySelect = document.getElementById("difficulty");
+const levelSelect = document.getElementById("startingLevel");
+const difficultyInfo = document.getElementById("difficultyInfo");
+
+const startBtn = document.getElementById("startBtn");
+const pauseBtn = document.getElementById("pauseBtn");
+const restartBtn = document.getElementById("restartBtn");
+const soundBtn = document.getElementById("soundBtn");
+
+const leaderboardEl = document.getElementById("leaderboard");
+const bestInfo = document.getElementById("bestInfo");
+
+const SCORE_KEY = "nayanBugSmashLeaderboardV2";
+const NAME_KEY = "nayanBugSmashPlayer";
+
+const settings = {
+    easy:   {spawn:1150,life:2600,mult:1,bonus:.12},
+    medium: {spawn:850,life:2000,mult:1.3,bonus:.18},
+    hard:   {spawn:650,life:1550,mult:1.7,bonus:.24},
+    insane: {spawn:450,life:1150,mult:2.3,bonus:.30}
+};
+
+let player = "";
+let difficulty = "medium";
+let score = 0;
+let time = 45;
+let lives = 3;
+let combo = 0;
+let level = 1;
+let startLevel = 1;
+
+let running = false;
+let paused = false;
+let sound = true;
+let frozen = false;
+
+let spawnTimer;
+let countdown;
+let freezeTimer;
+let audio;
+
+let gameDuration = 45;
+let comboTimer = 0;
+let lastComboTime = 0;
+let activeBugs = 0;
+
+nameInput.value = localStorage.getItem(NAME_KEY) || "";
+
+difficultySelect.onchange = () => {
+    const descriptions = {
+        easy:"Easy: Slower bugs, longer visibility and relaxed gameplay.",
+        medium:"Medium: Balanced speed, challenge and bonus bugs.",
+        hard:"Hard: Faster bugs, shorter reaction time and more bombs.",
+        insane:"Insane: Extreme speed, short reaction time and maximum chaos."
+    };
+
+    difficultyInfo.textContent = descriptions[difficultySelect.value];
+};
+
+function getRecords() {
+    try {
+        const records = JSON.parse(localStorage.getItem(SCORE_KEY));
+        return Array.isArray(records) ? records : [];
+    } catch(e) {
+        return [];
+    }
+}
+
+function saveRecords(records) {
+    try {
+        localStorage.setItem(SCORE_KEY, JSON.stringify(records));
+    } catch(e) {
+        alert("Browser storage is unavailable. Scores may not be saved.");
+    }
+}
+
+function updateLeaderboard() {
+    const records = getRecords();
+
+    records.sort((a,b) => b.score - a.score);
+
+    leaderboardEl.innerHTML = "";
+
+    if (!records.length) {
+        leaderboardEl.innerHTML =
+            '<tr><td colspan="4" style="color:#91a1bd">No scores yet. Start playing!</td></tr>';
+    }
+
+    records.slice(0,10).forEach((record,index) => {
+        const tr = document.createElement("tr");
+
+        const rank = document.createElement("td");
+        rank.className = "rank";
+        rank.textContent = index === 0 ? "🥇" : index === 1 ? "🥈" : index === 2 ? "🥉" : index+1;
+
+        const name = document.createElement("td");
+        name.textContent = record.name;
+
+        const diff = document.createElement("td");
+        diff.textContent = record.difficulty.toUpperCase();
+
+        const pts = document.createElement("td");
+        pts.textContent = record.score;
+
+        tr.append(rank,name,diff,pts);
+        leaderboardEl.appendChild(tr);
+    });
+
+    const personal = records.filter(r => r.name.toLowerCase() === player.toLowerCase());
+    const best = personal.length ? Math.max(...personal.map(r => r.score)) : 0;
+
+    bestInfo.textContent = "Your personal best: " + best;
+}
+
+function updateUI() {
+    scoreEl.textContent = String(score).padStart(4,"0");
+    timeEl.textContent = time;
+    livesEl.textContent = "❤️".repeat(lives) + "🖤".repeat(3-lives);
+    levelEl.textContent = level;
+    comboEl.textContent = "x" + Math.max(1,Math.min(5,Math.floor(combo/5)+1));
+
+    timeBar.style.width = Math.max(0,time/gameDuration*100) + "%";
+    timeBar.style.background = time <= 10 ? "#ff4267" : "#35ff9c";
+}
+
+function playTone(freq,duration=.08) {
+    if (!sound) return;
+
+    try {
+        audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+
+        if (audio.state === "suspended") audio.resume();
+
+        const osc = audio.createOscillator();
+        const gain = audio.createGain();
+
+        osc.type = "sine";
+        osc.frequency.value = freq;
+
+        gain.gain.setValueAtTime(.08,audio.currentTime);
+        gain.gain.exponentialRampToValueAtTime(.001,audio.currentTime+duration);
+
+        osc.connect(gain);
+        gain.connect(audio.destination);
+
+        osc.start();
+        osc.stop(audio.currentTime+duration);
+    } catch(e) {}
+}
+
+function floatingText(x,y,text,color) {
+    const pop = document.createElement("div");
+    pop.className = "pop";
+    pop.textContent = text;
+    pop.style.left = x + "px";
+    pop.style.top = y + "px";
+    pop.style.color = color;
+
+    arena.appendChild(pop);
+    setTimeout(() => pop.remove(),700);
+}
+
+function showOverlay(emoji,title,message,buttonText,action) {
+    overlay.innerHTML = `
+        <div class="overlay-content">
+            <div class="big-emoji">${emoji}</div>
+            <h2>${title}</h2>
+            <p>${message}</p>
+            <button class="primary" id="overlayAction">${buttonText}</button>
+        </div>
+    `;
+
+    overlay.style.display = "flex";
+    document.getElementById("overlayAction").onclick = action;
+}
+
+function clearBugs() {
+    arena.querySelectorAll(".bug,.pop").forEach(el => el.remove());
+    activeBugs = 0;
+}
+
+function startGame() {
+    player = nameInput.value.trim().replace(/\s+/g," ");
+
+    if (!player) {
+        alert("Please enter your player name before starting!");
+        nameInput.focus();
+        return;
+    }
+
+    if (player.length > 16) {
+        alert("Player name must be 16 characters or less.");
+        return;
+    }
+
+    localStorage.setItem(NAME_KEY,player);
+
+    difficulty = difficultySelect.value;
+    startLevel = Number(levelSelect.value);
+
+    score = 0;
+    time = 45;
+    gameDuration = 45;
+    lives = 3;
+    combo = 0;
+    level = startLevel;
+    frozen = false;
+
+    running = true;
+    paused = false;
+
+    clearInterval(spawnTimer);
+    clearInterval(countdown);
+    clearInterval(freezeTimer);
+    clearBugs();
+
+    overlay.style.display = "none";
+
+    pauseBtn.disabled = false;
+    pauseBtn.textContent = "⏸ Pause";
+
+    statusEl.textContent = "BUG HUNT ACTIVE";
+    document.getElementById("playerDisplay").textContent = "PLAYER: " + player;
+
+    updateUI();
+    updateLeaderboard();
+
+    spawnBug();
+    scheduleSpawn();
+
+    countdown = setInterval(() => {
+        if (!running || paused) return;
+
+        time--;
+
+        if (score >= level*100 && level < 10) {
+            level++;
+            floatingText(arena.clientWidth/2,60,"LEVEL "+level,"#9b72ff");
+            playTone(850,.18);
+        }
+
+        if (time <= 0) {
+            time = 0;
+            endGame();
+        }
+
+        updateUI();
+    },1000);
+}
+
+function scheduleSpawn() {
+    clearInterval(spawnTimer);
+
+    if (!running) return;
+
+    const base = settings[difficulty].spawn;
+    const delay = Math.max(220,base-(level-1)*65);
+
+    spawnTimer = setInterval(() => {
+        if (!running || paused) return;
+
+        const maxActive = difficulty === "easy" ? 4 :
+                          difficulty === "medium" ? 5 :
+                          difficulty === "hard" ? 6 : 8;
+
+        if (activeBugs < maxActive) spawnBug();
+    },delay);
+}
+
+function spawnBug() {
+    if (!running || paused) return;
+
+    const bug = document.createElement("button");
+    bug.className = "bug";
+    bug.type = "button";
+
+    const rand = Math.random();
+    let type = "normal";
+
+    if (rand < .09) {
+        type = "gold";
+        bug.textContent = "🌟";
+        bug.classList.add("gold");
+    } else if (rand < settings[difficulty].bonus) {
+        type = "bomb";
+        bug.textContent = "💣";
+        bug.classList.add("bomb");
+    } else if (rand < settings[difficulty].bonus + .08) {
+        type = "speed";
+        bug.textContent = "⚡";
+        bug.classList.add("speed");
+    } else if (rand < settings[difficulty].bonus + .15) {
+        type = "freeze";
+        bug.textContent = "❄️";
+        bug.classList.add("freeze");
+    } else {
+        const bugs = ["🐛","🦠","👾","🪲","🐜","🤖"];
+        bug.textContent = bugs[Math.floor(Math.random()*bugs.length)];
+    }
+
+    bug.dataset.type = type;
+
+    const maxX = Math.max(0,arena.clientWidth-65);
+    const maxY = Math.max(0,arena.clientHeight-80);
+
+    bug.style.left = Math.random()*maxX+"px";
+    bug.style.top = 45+Math.random()*Math.max(0,maxY-45)+"px";
+
+    activeBugs++;
+
+    bug.onclick = e => {
+        e.stopPropagation();
+
+        if (!running || paused) return;
+
+        const rect = bug.getBoundingClientRect();
+        const ar = arena.getBoundingClientRect();
+
+        const x = rect.left-ar.left;
+        const y = rect.top-ar.top;
+
+        if (type === "bomb") {
+            lives--;
+            combo = 0;
+            playTone(130,.2);
+            floatingText(x,y,"-1 LIFE","#ff4267");
+        } else {
+            combo++;
+
+            const multiplier = Math.min(5,Math.floor(combo/5)+1);
+
+            const points = type === "gold" ? 50 :
+                          type === "speed" ? 25 :
+                          type === "freeze" ? 20 : 10;
+
+            score += Math.round(points*multiplier);
+
+            playTone(type === "gold" ? 950 : 650);
+            floatingText(x,y,"+"+points*multiplier,"#35ff9c");
+
+            if (combo % 5 === 0) {
+                floatingText(x,y-20,"COMBO x"+multiplier,"#ffd84d");
+                playTone(1000,.12);
+            }
+
+            if (type === "freeze") {
+                frozen = true;
+                clearInterval(freezeTimer);
+
+                freezeTimer = setTimeout(() => {
+                    frozen = false;
+                    if (running && !paused) scheduleSpawn();
+                },3000);
+
+                clearInterval(spawnTimer);
+            }
+        }
+
+        bug.remove();
+        activeBugs--;
+
+        if (lives <= 0) {
+            endGame();
+            return;
+        }
+
+        level = Math.min(10,startLevel+Math.floor(score/100));
+
+        if (!frozen) scheduleSpawn();
+
+        updateUI();
+    };
+
+    arena.appendChild(bug);
+
+    const lifespan = Math.max(500,settings[difficulty].life-(level-1)*100);
+
+    setTimeout(() => {
+        if (bug.parentNode && running) {
+            bug.remove();
+            activeBugs--;
+
+            combo = 0;
+            updateUI();
+        }
+    },lifespan);
+}
+
+function togglePause() {
+    if (!running) return;
+
+    paused = !paused;
+
+    pauseBtn.textContent = paused ? "▶ Resume" : "⏸ Pause";
+    statusEl.textContent = paused ? "SYSTEM PAUSED" : "BUG HUNT ACTIVE";
+
+    if (paused) {
+        clearInterval(spawnTimer);
+
+        showOverlay(
+            "☕",
+            "GAME PAUSED",
+            "Take a break, IT engineer.<br>Your bugs are waiting.",
+            "▶ RESUME",
+            () => {
+                paused = false;
+                overlay.style.display = "none";
+                statusEl.textContent = "BUG HUNT ACTIVE";
+                pauseBtn.textContent = "⏸ Pause";
+
+                if (!frozen) scheduleSpawn();
+            }
+        );
+    } else {
+        overlay.style.display = "none";
+        if (!frozen) scheduleSpawn();
+    }
+}
+
+function endGame() {
+    running = false;
+    paused = false;
+
+    clearInterval(spawnTimer);
+    clearInterval(countdown);
+    clearInterval(freezeTimer);
+
+    clearBugs();
+
+    pauseBtn.disabled = true;
+    statusEl.textContent = "SYSTEM CLEANED";
+
+    const records = getRecords();
+
+    records.push({
+        name:player,
+        score:score,
+        difficulty:difficulty,
+        level:level,
+        date:new Date().toISOString()
+    });
+
+    records.sort((a,b) => b.score-a.score);
+    saveRecords(records.slice(0,100));
+    updateLeaderboard();
+
+    const best = Math.max(score,...records.filter(r => r.name.toLowerCase()===player.toLowerCase()).map(r=>r.score));
+
+    const emoji = score >= 500 ? "🏆" : score >= 250 ? "😎" : "💻";
+    const title = score >= 500 ? "BUG SLAYER!" : "GAME OVER!";
+
+    showOverlay(
+        emoji,
+        title,
+        `Player: <b>${escapeHTML(player)}</b><br>
+        Final Score: <b style="color:#00d9ff">${score}</b><br>
+        Personal Best: <b style="color:#ffd84d">${best}</b><br>
+        Difficulty: ${difficulty.toUpperCase()}<br>
+        Final Level: ${level}<br><br>
+        ${score>=500?"Legendary performance!":"The bugs are coming back. Try again!"}`,
+        "↻ PLAY AGAIN",
+        startGame
+    );
+}
+
+function escapeHTML(str) {
+    return str.replace(/[&<>"']/g,c => ({
+        "&":"&amp;",
+        "<":"&lt;",
+        ">":"&gt;",
+        '"':"&quot;",
+        "'":"&#39;"
+    }[c]));
+}
+
+startBtn.onclick = startGame;
+restartBtn.onclick = startGame;
+pauseBtn.onclick = togglePause;
+
+soundBtn.onclick = () => {
+    sound = !sound;
+    soundBtn.textContent = sound ? "🔊 Sound ON" : "🔇 Sound OFF";
+
+    if (sound) playTone(600);
+};
+
+nameInput.addEventListener("keydown",e => {
+    if (e.key === "Enter") startGame();
+});
+
+updateLeaderboard();
+updateUI();
+</script>
+
+</body>
+</html>

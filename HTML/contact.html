@@ -1,37 +1,607 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-    content="Contact Nayan Tadas for IT Support, Desktop Support, Technical Support, Networking and Cloud Computing opportunities. Connect for professional inquiries and collaboration.">
+        content="Contact Nayan Tadas for Desktop Support, IT Support, Technical Support, Networking and Cloud Computing opportunities.">
 
-<!-- Author and Search Engine Settings -->
-<meta name="author" content="Nayan Tadas">
-<meta name="robots" content="index, follow">
+    <meta name="author" content="Nayan Tadas">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#07111f">
 
-<!-- Social Media Preview -->
-<meta property="og:type" content="website">
-<meta property="og:title" content="Contact Nayan Tadas | IT Support Portfolio">
-<meta property="og:description" content="Get in touch with Nayan Tadas for IT Support, Desktop Support and technical opportunities.">
-<meta property="og:url" content="https://nayantadas07.github.io/nayan-portfolio/HTML/contact.html">
-<meta property="og:image" content="https://nayantadas07.github.io/nayan-portfolio/assets/images/nayan-profile.jpg">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact Nayan Tadas | Nayan.IT">
+    <meta property="og:description"
+        content="Connect with Nayan Tadas for IT Support, Desktop Support and technical opportunities.">
+    <meta property="og:url"
+        content="https://nayantadas07.github.io/nayan-portfolio/HTML/contact.html">
+    <meta property="og:image"
+        content="https://nayantadas07.github.io/nayan-portfolio/assets/images/nayan-profile.jpg">
 
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Contact Nayan Tadas">
-<meta name="twitter:description" content="Connect with me for IT Support and technical opportunities.">
-<meta name="twitter:image" content="https://nayantadas07.github.io/nayan-portfolio/assets/images/nayan-profile.jpg">
+    <!-- Twitter Preview -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Contact Nayan Tadas | Nayan.IT">
+    <meta name="twitter:description"
+        content="Connect with me for IT Support and technical opportunities.">
+    <meta name="twitter:image"
+        content="https://nayantadas07.github.io/nayan-portfolio/assets/images/nayan-profile.jpg">
 
-    <title>Contact | Nayan Tadas</title>
+    <title>Contact | Nayan Tadas - Nayan.IT</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
     <link rel="stylesheet" href="style.css">
+
+    <!-- Contact Page Styles -->
+    <style>
+
+        /* ==============================
+           CONTACT PAGE
+        ============================== */
+
+        .contact-page {
+            --contact-blue: #38bdf8;
+            --contact-blue-dark: #0ea5e9;
+            --contact-bg: #07111f;
+            --contact-card: rgba(15, 27, 46, 0.82);
+            --contact-border: rgba(56, 189, 248, 0.16);
+
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 24px 100px;
+            overflow: hidden;
+        }
+
+        .contact-page *,
+        .contact-page *::before,
+        .contact-page *::after {
+            box-sizing: border-box;
+        }
+
+        /* ==============================
+           HERO
+        ============================== */
+
+        .contact-heading {
+            text-align: center;
+            max-width: 760px;
+            margin: 0 auto 65px;
+            animation: contactFadeUp 0.8s ease both;
+        }
+
+        .contact-heading .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--contact-blue);
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+
+        .contact-heading .section-label::before,
+        .contact-heading .section-label::after {
+            content: "";
+            width: 25px;
+            height: 1px;
+            background: var(--contact-blue);
+            opacity: 0.7;
+        }
+
+        .contact-heading h1 {
+            font-size: clamp(38px, 6vw, 68px);
+            line-height: 1.1;
+            font-weight: 800;
+            margin: 0 0 22px;
+            letter-spacing: -1.5px;
+        }
+
+        .contact-heading h1 .blue-text {
+            color: var(--contact-blue);
+        }
+
+        .contact-heading > p:last-child {
+            color: #a7b4c8;
+            font-size: 16px;
+            line-height: 1.8;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+
+        /* ==============================
+           CONTACT GRID
+        ============================== */
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 30px;
+            align-items: stretch;
+        }
+
+        .contact-info,
+        .contact-form-card {
+            position: relative;
+            background: var(--contact-card);
+            border: 1px solid var(--contact-border);
+            border-radius: 22px;
+            padding: 36px;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+            animation: contactFadeUp 0.8s ease both;
+            transition:
+                border-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .contact-info {
+            animation-delay: 0.12s;
+        }
+
+        .contact-form-card {
+            animation-delay: 0.22s;
+        }
+
+        .contact-info:hover,
+        .contact-form-card:hover {
+            border-color: rgba(56, 189, 248, 0.35);
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+        }
+
+        .contact-info h2,
+        .contact-form-card h2 {
+            font-size: 25px;
+            color: #f1f5f9;
+            margin: 0 0 12px;
+            font-weight: 700;
+        }
+
+        .contact-intro {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.7;
+            margin: 0 0 30px;
+        }
+
+        /* ==============================
+           CONTACT ITEMS
+        ============================== */
+
+        .contact-items {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 17px;
+            padding: 18px;
+            background: rgba(255, 255, 255, 0.025);
+            border: 1px solid rgba(148, 163, 184, 0.08);
+            border-radius: 14px;
+            transition:
+                transform 0.3s ease,
+                background 0.3s ease,
+                border-color 0.3s ease;
+        }
+
+        .contact-item:hover {
+            transform: translateX(5px);
+            background: rgba(56, 189, 248, 0.055);
+            border-color: rgba(56, 189, 248, 0.25);
+        }
+
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            flex: 0 0 48px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 13px;
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.15);
+            color: var(--contact-blue);
+            font-size: 19px;
+            font-weight: 700;
+        }
+
+        .contact-item h3 {
+            color: #e2e8f0;
+            font-size: 15px;
+            font-weight: 600;
+            margin: 0 0 7px;
+        }
+
+        .contact-item p,
+        .contact-item a {
+            color: #94a3b8;
+            font-size: 13px;
+            line-height: 1.6;
+            margin: 0;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-item a {
+            text-decoration: none;
+            transition: color 0.25s ease;
+        }
+
+        .contact-item a:hover {
+            color: var(--contact-blue);
+        }
+
+        /* ==============================
+           AVAILABILITY NOTE
+        ============================== */
+
+        .contact-availability {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 28px;
+            padding: 15px 17px;
+            border-radius: 12px;
+            background: rgba(34, 197, 94, 0.055);
+            border: 1px solid rgba(34, 197, 94, 0.13);
+            color: #a7b4c8;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .availability-dot {
+            width: 9px;
+            height: 9px;
+            flex: 0 0 9px;
+            background: #22c55e;
+            border-radius: 50%;
+            box-shadow: 0 0 12px rgba(34, 197, 94, 0.6);
+            animation: contactPulse 2s infinite;
+        }
+
+        /* ==============================
+           FORM
+        ============================== */
+
+        .contact-form-card form {
+            display: flex;
+            flex-direction: column;
+            gap: 21px;
+        }
+
+        .contact-page .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            width: 100%;
+        }
+
+        .contact-page .form-group label {
+            color: #dbe4f0;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .contact-page .form-group input,
+        .contact-page .form-group textarea {
+            width: 100%;
+            padding: 15px 16px;
+            border: 1px solid rgba(148, 163, 184, 0.16);
+            border-radius: 11px;
+            outline: none;
+            background: rgba(4, 12, 24, 0.65);
+            color: #f1f5f9;
+            font-family: inherit;
+            font-size: 14px;
+            transition:
+                border-color 0.25s ease,
+                box-shadow 0.25s ease,
+                background 0.25s ease;
+        }
+
+        .contact-page .form-group input {
+            min-height: 50px;
+        }
+
+        .contact-page .form-group textarea {
+            min-height: 145px;
+            resize: vertical;
+            line-height: 1.7;
+        }
+
+        .contact-page .form-group input::placeholder,
+        .contact-page .form-group textarea::placeholder {
+            color: #64748b;
+        }
+
+        .contact-page .form-group input:focus,
+        .contact-page .form-group textarea:focus {
+            border-color: var(--contact-blue);
+            background: rgba(4, 12, 24, 0.9);
+            box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.09);
+        }
+
+        /* ==============================
+           SUBMIT BUTTON
+        ============================== */
+
+        .contact-page .send-button {
+            width: 100%;
+            min-height: 54px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            border: none;
+            border-radius: 12px;
+            background: linear-gradient(
+                135deg,
+                #0ea5e9,
+                #2563eb
+            );
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 700;
+            font-family: inherit;
+            cursor: pointer;
+            box-shadow: 0 8px 25px rgba(14, 165, 233, 0.18);
+            transition:
+                transform 0.25s ease,
+                box-shadow 0.25s ease,
+                opacity 0.25s ease;
+        }
+
+        .contact-page .send-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 32px rgba(14, 165, 233, 0.3);
+        }
+
+        .contact-page .send-button:active {
+            transform: translateY(0);
+        }
+
+        .contact-page .send-button:focus-visible {
+            outline: 3px solid #7dd3fc;
+            outline-offset: 4px;
+        }
+
+        .contact-page .send-button:disabled {
+            cursor: not-allowed;
+            opacity: 0.65;
+            transform: none;
+        }
+
+        /* ==============================
+           FORM STATUS
+        ============================== */
+
+        .contact-page .form-status {
+            min-height: 22px;
+            margin: 0;
+            font-size: 13px;
+            line-height: 1.6;
+            text-align: center;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-page .form-status.success {
+            color: #4ade80;
+        }
+
+        .contact-page .form-status.error {
+            color: #fb7185;
+        }
+
+        .contact-page .form-status.loading {
+            color: var(--contact-blue);
+        }
+
+        /* ==============================
+           ANIMATIONS
+        ============================== */
+
+        @keyframes contactFadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes contactPulse {
+            0%, 100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.55;
+                transform: scale(0.82);
+            }
+        }
+
+        /* ==============================
+           TABLET
+        ============================== */
+
+        @media (max-width: 900px) {
+            .contact-page {
+                padding: 65px 22px 80px;
+            }
+
+            .contact-layout {
+                grid-template-columns: 1fr;
+                max-width: 700px;
+                margin: 0 auto;
+            }
+
+            .contact-info,
+            .contact-form-card {
+                padding: 32px;
+            }
+
+            .contact-heading {
+                margin-bottom: 50px;
+            }
+        }
+
+        /* ==============================
+           MOBILE
+        ============================== */
+
+        @media (max-width: 600px) {
+            .contact-page {
+                padding: 48px 16px 65px;
+            }
+
+            .contact-heading {
+                margin-bottom: 35px;
+            }
+
+            .contact-heading h1 {
+                font-size: clamp(35px, 10vw, 48px);
+                letter-spacing: -1px;
+            }
+
+            .contact-heading > p:last-child {
+                font-size: 14px;
+                line-height: 1.75;
+            }
+
+            .contact-heading .section-label {
+                font-size: 11px;
+                letter-spacing: 2px;
+            }
+
+            .contact-info,
+            .contact-form-card {
+                padding: 24px 20px;
+                border-radius: 17px;
+            }
+
+            .contact-info h2,
+            .contact-form-card h2 {
+                font-size: 21px;
+            }
+
+            .contact-intro {
+                font-size: 13px;
+                margin-bottom: 24px;
+            }
+
+            .contact-items {
+                gap: 13px;
+            }
+
+            .contact-item {
+                gap: 13px;
+                padding: 14px;
+            }
+
+            .contact-icon {
+                width: 42px;
+                height: 42px;
+                flex-basis: 42px;
+                font-size: 17px;
+                border-radius: 11px;
+            }
+
+            .contact-item h3 {
+                font-size: 14px;
+            }
+
+            .contact-item p,
+            .contact-item a {
+                font-size: 12px;
+            }
+
+            .contact-availability {
+                font-size: 12px;
+                padding: 13px;
+            }
+
+            .contact-form-card form {
+                gap: 18px;
+            }
+
+            .contact-page .form-group input,
+            .contact-page .form-group textarea {
+                padding: 13px 14px;
+                font-size: 14px;
+            }
+
+            .contact-page .send-button {
+                min-height: 50px;
+                font-size: 14px;
+            }
+        }
+
+        /* ==============================
+           SMALL MOBILE
+        ============================== */
+
+        @media (max-width: 360px) {
+            .contact-page {
+                padding-left: 12px;
+                padding-right: 12px;
+            }
+
+            .contact-info,
+            .contact-form-card {
+                padding: 20px 15px;
+            }
+
+            .contact-item {
+                gap: 10px;
+                padding: 12px;
+            }
+
+            .contact-icon {
+                width: 38px;
+                height: 38px;
+                flex-basis: 38px;
+            }
+        }
+
+        /* ==============================
+           REDUCED MOTION ACCESSIBILITY
+        ============================== */
+
+        @media (prefers-reduced-motion: reduce) {
+            .contact-page *,
+            .contact-page *::before,
+            .contact-page *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+    </style>
+
 </head>
 
 <body>
 
-    <!-- Navigation -->
+    <!-- ==============================
+         NAVIGATION
+    ============================== -->
+
     <header class="navbar">
 
         <a href="index.html" class="logo">
@@ -39,13 +609,15 @@
             <span>Nayan<span class="blue-text">.IT</span></span>
         </a>
 
-        <button class="menu-toggle" id="menuToggle"
+        <button class="menu-toggle"
+            id="menuToggle"
             aria-label="Open navigation menu"
             aria-expanded="false">
             ☰
         </button>
 
         <nav class="nav-links" id="navLinks">
+
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
             <a href="skills.html">Skills</a>
@@ -54,26 +626,34 @@
             <a href="knowledge.html">Knowledge Base</a>
             <a href="tools.html">Tools</a>
             <a href="certifications.html">Certifications</a>
+            <a href="bug-smash.html" class="arcade-icon" title="Play IT Bug Smash" aria-label="Play IT Bug Smash">
+    <i class="fas fa-gamepad"></i>
+</a>
             <a href="contact.html" class="contact-link active">Contact</a>
-            
+
         </nav>
 
     </header>
 
 
+    <!-- ==============================
+         MAIN CONTACT PAGE
+    ============================== -->
+
     <main class="contact-page">
 
-        <!-- Heading -->
+        <!-- Hero -->
         <section class="contact-heading">
 
             <p class="section-label">LET'S CONNECT</p>
 
-            <h1>Get In <span class="blue-text">Touch</span></h1>
+            <h1>
+                Get In <span class="blue-text">Touch</span>
+            </h1>
 
             <p>
-                Interested in discussing IT opportunities,
-                technical projects or professional collaboration?
-                Feel free to contact me.
+                Have an IT opportunity, professional inquiry or technical
+                collaboration in mind? Send me a message and let's connect.
             </p>
 
         </section>
@@ -88,49 +668,93 @@
                 <h2>Contact Information</h2>
 
                 <p class="contact-intro">
-                    You can reach me through the following channels.
+                    Feel free to connect with me through the following channels.
                 </p>
 
-                <div class="contact-item">
-                    <span class="contact-icon">✉</span>
-                    <div>
-                        <h3>Email</h3>
-                        <a href="mailto:YOUR_EMAIL@example.com">
-                            nayantadas17@gmail.com
-                        </a>
+                <div class="contact-items">
+
+                    <!-- Email -->
+                    <div class="contact-item">
+
+                        <span class="contact-icon" aria-hidden="true">
+                            ✉
+                        </span>
+
+                        <div>
+                            <h3>Email</h3>
+
+                            <a href="mailto:nayantadasofficial@gmail.com">
+                                nayantadasofficial@gmail.com
+                            </a>
+                        </div>
+
                     </div>
+
+                    <!-- LinkedIn -->
+                    <div class="contact-item">
+
+                        <span class="contact-icon" aria-hidden="true">
+                            in
+                        </span>
+
+                        <div>
+                            <h3>LinkedIn</h3>
+
+                            <a href="https://www.linkedin.com/in/nayan-tadas-b419a13b4/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Visit LinkedIn Profile ↗
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <!-- GitHub -->
+                    <div class="contact-item">
+
+                        <span class="contact-icon" aria-hidden="true">
+                            GH
+                        </span>
+
+                        <div>
+                            <h3>GitHub</h3>
+
+                            <a href="https://github.com/nayantadas07"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Visit GitHub Profile ↗
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <!-- Location -->
+                    <div class="contact-item">
+
+                        <span class="contact-icon" aria-hidden="true">
+                            ⌖
+                        </span>
+
+                        <div>
+                            <h3>Location</h3>
+
+                            <p>Wardha, Maharashtra, India</p>
+                        </div>
+
+                    </div>
+
                 </div>
 
-                <div class="contact-item">
-                    <span class="contact-icon">in</span>
-                    <div>
-                        <h3>LinkedIn</h3>
-                        <a href="https://www.linkedin.com/in/nayan-tadas-b419a13b4?utm_source=share_via&utm_content=profile&utm_medium=member_android"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Visit LinkedIn Profile
-                        </a>
-                    </div>
-                </div>
+                <!-- Availability -->
+                <div class="contact-availability">
 
-                <div class="contact-item">
-                    <span class="contact-icon">GH</span>
-                    <div>
-                        <h3>GitHub</h3>
-                        <a href="https://github.com/nayantadas07"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Visit GitHub Profile
-                        </a>
-                    </div>
-                </div>
+                    <span class="availability-dot" aria-hidden="true"></span>
 
-                <div class="contact-item">
-                    <span class="contact-icon">⌖</span>
-                    <div>
-                        <h3>Location</h3>
-                        <p>Wardha, Maharashtra, India</p>
-                    </div>
+                    <span>
+                        Open to Fresher IT Support, Desktop Support and
+                        Technical Support opportunities.
+                    </span>
+
                 </div>
 
             </div>
@@ -142,61 +766,101 @@
                 <h2>Send Me a Message</h2>
 
                 <p class="contact-intro">
-                    Fill in the details below to start a conversation.
+                    Complete the form below to send your message directly.
                 </p>
 
                 <form id="contactForm">
 
+                    <!-- Name -->
                     <div class="form-group">
-                        <label for="name">Your Name</label>
+
+                        <label for="name">
+                            Your Name
+                        </label>
+
                         <input
                             type="text"
                             id="name"
-                            name="name"
+                            name="from_name"
                             placeholder="Enter your full name"
+                            autocomplete="name"
+                            maxlength="100"
                             required
                         >
+
                     </div>
 
+                    <!-- Email -->
                     <div class="form-group">
-                        <label for="email">Email Address</label>
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
                         <input
                             type="email"
                             id="email"
-                            name="email"
+                            name="from_email"
                             placeholder="Enter your email address"
+                            autocomplete="email"
+                            maxlength="150"
                             required
                         >
+
                     </div>
 
+                    <!-- Subject -->
                     <div class="form-group">
-                        <label for="subject">Subject</label>
+
+                        <label for="subject">
+                            Subject
+                        </label>
+
                         <input
                             type="text"
                             id="subject"
                             name="subject"
                             placeholder="Enter message subject"
+                            maxlength="150"
                             required
                         >
+
                     </div>
 
+                    <!-- Message -->
                     <div class="form-group">
-                        <label for="message">Your Message</label>
+
+                        <label for="message">
+                            Your Message
+                        </label>
+
                         <textarea
                             id="message"
                             name="message"
                             rows="5"
                             placeholder="Write your message here..."
+                            maxlength="3000"
                             required
                         ></textarea>
+
                     </div>
 
-                    <button type="submit" class="send-button">
-                        Send Message →
+                    <!-- Submit -->
+                    <button type="submit" class="send-button" id="sendButton">
+
+                        <span id="buttonText">
+                            Send Message →
+                        </span>
+
                     </button>
 
-                    <p id="formStatus" class="form-status"
-                       aria-live="polite"></p>
+                    <!-- Form Status -->
+                    <p
+                        id="formStatus"
+                        class="form-status"
+                        aria-live="polite"
+                        role="status">
+                    </p>
 
                 </form>
 
@@ -207,26 +871,90 @@
     </main>
 
 
-    <!-- Footer -->
+    <!-- ==============================
+         FOOTER
+    ============================== -->
+
     <footer class="footer">
+
         <p>
             © <span id="currentYear"></span>
             Nayan Tadas. All rights reserved.
         </p>
+
     </footer>
 
 
-<script
-  type="text/javascript"
-  src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
-</script>
+    <!-- ==============================
+         EMAILJS
+    ============================== -->
 
-<script>
-  emailjs.init({
-    publicKey: "VZcO6KNEmrvGmNezm"
-  });
-</script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
 
+    <script>
+
+        /* Initialize EmailJS */
+        emailjs.init({
+            publicKey: "VZcO6KNEmrvGmNezm"
+        });
+
+
+        /* Contact Form Submission */
+        const contactForm = document.getElementById("contactForm");
+        const formStatus = document.getElementById("formStatus");
+        const sendButton = document.getElementById("sendButton");
+        const buttonText = document.getElementById("buttonText");
+
+        contactForm.addEventListener("submit", async function (event) {
+
+            event.preventDefault();
+
+            if (!contactForm.checkValidity()) {
+                contactForm.reportValidity();
+                return;
+            }
+
+            sendButton.disabled = true;
+            buttonText.textContent = "Sending Message...";
+            formStatus.textContent = "Please wait while your message is being sent.";
+            formStatus.className = "form-status loading";
+
+            try {
+
+                await emailjs.sendForm(
+                    "service_3923wud",
+                    "template_jp04v4o",
+                    contactForm
+                );
+
+                formStatus.textContent =
+                    "Message sent successfully! Thank you for contacting me.";
+
+                formStatus.className = "form-status success";
+
+                contactForm.reset();
+
+            } catch (error) {
+
+                console.error("EmailJS Error:", error);
+
+                formStatus.textContent =
+                    "Message could not be sent. Please try again or contact me directly by email.";
+
+                formStatus.className = "form-status error";
+
+            } finally {
+
+                sendButton.disabled = false;
+                buttonText.textContent = "Send Message →";
+
+            }
+
+        });
+
+    </script>
+
+    <!-- Existing Shared JavaScript -->
     <script src="main.js"></script>
 
 </body>
